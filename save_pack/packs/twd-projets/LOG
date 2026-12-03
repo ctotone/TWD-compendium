@@ -1,5 +1,8 @@
-2026/12/03-12:49:04.611 2010 Delete type=3 #1
-2026/12/03-13:11:48.012 1b34 Level-0 table #5: started
-2026/12/03-13:11:48.017 1b34 Level-0 table #5: 7363 bytes OK
-2026/12/03-13:11:48.018 1b34 Delete type=0 #3
-2026/12/03-13:11:48.030 1b34 Manual compaction at level-0 from '!folders!7hIj6g20LU1bb39e' @ 72057594037927935 : 1 .. '!items!TWDProject000017' @ 0 : 0; will stop at (end)
+2026/12/03-15:15:22.735 4e8 Recovering log #4
+2026/12/03-15:15:22.740 4e8 Delete type=0 #4
+2026/12/03-15:15:22.740 4e8 Delete type=3 #2
+2026/12/03-16:24:06.647 250 Level-0 table #9: started
+2026/12/03-16:24:06.648 250 Level-0 table #9: 0 bytes OK
+2026/12/03-16:24:06.649 250 Delete type=0 #7
+2026/12/03-16:24:06.652 250 Manual compaction at level-0 from '!folders!7hIj6g20LU1bb39e' @ 72057594037927935 : 1 .. '!items!TWDProject000017' @ 0 : 0; will stop at (end)
+2026/12/03-16:24:06.653 250 Manual compaction at level-1 from '!folders!7hIj6g20LU1bb39e' @ 72057594037927935 : 1 .. '!items!TWDProject000017' @ 0 : 0; will stop at (end)

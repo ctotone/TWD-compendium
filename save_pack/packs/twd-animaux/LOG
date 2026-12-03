@@ -1,0 +1,5 @@
+2026/12/03-16:11:39.019 13f0 Delete type=3 #1
+2026/12/03-16:24:06.684 250 Level-0 table #5: started
+2026/12/03-16:24:06.688 250 Level-0 table #5: 5881 bytes OK
+2026/12/03-16:24:06.689 250 Delete type=0 #3
+2026/12/03-16:24:06.695 250 Manual compaction at level-0 from '!actors!TWDBatch10000001' @ 72057594037927935 : 1 .. '!actors!TWDBatch10000010' @ 0 : 0; will stop at (end)

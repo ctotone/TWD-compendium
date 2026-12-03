@@ -1,0 +1,5 @@
+2026/12/03-12:35:03.996 94c Delete type=3 #1
+2026/12/03-13:11:48.024 1b34 Level-0 table #5: started
+2026/12/03-13:11:48.027 1b34 Level-0 table #5: 19399 bytes OK
+2026/12/03-13:11:48.028 1b34 Delete type=0 #3
+2026/12/03-13:11:48.031 1b34 Manual compaction at level-0 from '!items!TWDInjury0000011' @ 72057594037927935 : 1 .. '!items!TWDInjury0000066' @ 0 : 0; will stop at (end)

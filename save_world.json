@@ -1,0 +1,138 @@
+{
+  "title": "The Walking Dead",
+  "system": "twdu",
+  "id": "the-walking-dead",
+  "coreVersion": "14.371",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "systemVersion": "5.0.0",
+  "lastPlayed": "Thu Dec 03 2026 09:33:25 GMT+0100 (heure normale d’Europe centrale)",
+  "packs": [
+    {
+      "name": "twd-armes-protections",
+      "label": "Armes et protections",
+      "type": "Item",
+      "path": "packs/twd-armes-protections",
+      "system": "twdu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "package": "world",
+      "id": "world.twd-armes-protections",
+      "packageType": "world",
+      "packageName": "the-walking-dead",
+      "index": [],
+      "folders": []
+    },
+    {
+      "name": "twd-equipement",
+      "label": "Équipement",
+      "type": "Item",
+      "banner": "worlds/the-walking-dead/assets/banners/banner_equipements.webp",
+      "path": "packs/twd-equipement",
+      "system": "twdu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "package": "world",
+      "id": "world.twd-equipement",
+      "packageType": "world",
+      "packageName": "the-walking-dead",
+      "index": [],
+      "folders": []
+    },
+    {
+      "name": "twd-talents",
+      "label": "Talents",
+      "type": "Item",
+      "path": "packs/twd-talents",
+      "system": "twdu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "package": "world",
+      "id": "world.twd-talents",
+      "packageType": "world",
+      "packageName": "the-walking-dead",
+      "index": [],
+      "folders": []
+    },
+    {
+      "name": "twd-vehicules",
+      "label": "Véhicules",
+      "type": "Item",
+      "path": "packs/twd-vehicules",
+      "system": "twdu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "package": "world",
+      "id": "world.twd-vehicules",
+      "packageType": "world",
+      "packageName": "the-walking-dead",
+      "index": [],
+      "folders": []
+    },
+    {
+      "name": "twd-blessures-critiques",
+      "label": "Blessures critiques",
+      "type": "Item",
+      "path": "packs/twd-blessures-critiques",
+      "system": "twdu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "package": "world",
+      "id": "world.twd-blessures-critiques",
+      "packageType": "world",
+      "packageName": "the-walking-dead",
+      "index": [],
+      "folders": []
+    },
+    {
+      "name": "twd-projets",
+      "label": "Projets",
+      "type": "Item",
+      "path": "packs/twd-projets",
+      "system": "twdu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "package": "world",
+      "id": "world.twd-projets",
+      "packageType": "world",
+      "packageName": "the-walking-dead",
+      "index": [],
+      "folders": []
+    },
+    {
+      "name": "twd-refuges",
+      "label": "Refuges",
+      "type": "Actor",
+      "path": "packs/twd-refuges",
+      "system": "twdu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "package": "world"
+    }
+  ],
+  "description": "",
+  "flags": {}
+}
